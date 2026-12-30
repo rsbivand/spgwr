@@ -6,7 +6,9 @@
 */
 
 /* .C calls */
-extern void gw_adapt(void *, void *, void *, void *, void *, void *, void *, void *, void *, void *);
+/*extern void gw_adapt(void *, void *, void *, void *, void *, void *, void *, void *, void *, void *);*/
+
+extern void gw_adapt(double *u, double *v, double *uout, double *vout, int *n1, int *n2, double *bw, double *qin, double *d, int *lonlat);
 
 static const R_CMethodDef CEntries[] = {
     {"gw_adapt", (DL_FUNC) &gw_adapt, 10},
@@ -17,4 +19,5 @@ void R_init_spgwr(DllInfo *dll)
 {
     R_registerRoutines(dll, CEntries, NULL, NULL, NULL);
     R_useDynamicSymbols(dll, FALSE);
+    R_forceSymbols(dll, TRUE);
 }

@@ -1,2 +1,5 @@
 destination: "docs"
-
+template:
+  bootstrap: 5
+  math-rendering: mathjax
+url: https://rsbivand.github.io/spgwr

@@ -20,11 +20,10 @@ gw.adapt <- function(dp, fp, quant, longlat=FALSE) {
 	if (quant > 1) {
 		factor <- quant
 		quant <- 1
-		res <- .C("gw_adapt", dp[,1], dp[,2],
+		res <- .C(C_gw_adapt, dp[,1], dp[,2],
 			fp[,1], fp[,2], as.integer(n1),
 			as.integer(n2), as.double(bw), as.double(quant),
-			dists, as.integer(longlat), 
-			PACKAGE="spgwr")[[7]]
+			dists, as.integer(longlat))[[7]]
 		res <- res*factor
 	} else {
 		n.ideal <- n1*quant
@@ -32,16 +31,14 @@ gw.adapt <- function(dp, fp, quant, longlat=FALSE) {
 		n.higher <- n.lower+1
 		q1 <- n.lower/n1
 		q2 <- n.higher/n1
-		res1 <- .C("gw_adapt", dp[,1], dp[,2],
+		res1 <- .C(C_gw_adapt, dp[,1], dp[,2],
 			fp[,1], fp[,2], as.integer(n1),
 			as.integer(n2), as.double(bw), as.double(q1),
-			dists, as.integer(longlat), 
-			PACKAGE="spgwr")[[7]]
-		res2 <- .C("gw_adapt", dp[,1], dp[,2],
+			dists, as.integer(longlat))[[7]]
+		res2 <- .C(C_gw_adapt, dp[,1], dp[,2],
 			fp[,1], fp[,2], as.integer(n1),
 			as.integer(n2), as.double(bw), as.double(q2),
-			dists, as.integer(longlat), 
-			PACKAGE="spgwr")[[7]]
+			dists, as.integer(longlat))[[7]]
 
 		res <- (n.ideal - n.lower)*res2 + (n.higher - n.ideal)*res1
 	}

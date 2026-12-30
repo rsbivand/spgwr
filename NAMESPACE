@@ -1,4 +1,4 @@
-useDynLib(spgwr)
+useDynLib(spgwr, .registration = TRUE, .fixes = "C_")
 
 import(sp)
 import(spData)

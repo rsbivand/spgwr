@@ -1,6 +1,6 @@
 Package: spgwr
-Version: 0.6-37
-Date: 2024-06-10
+Version: 0.6-38
+Date: 2027-01-07
 Title: Geographically Weighted Regression
 Encoding: UTF-8
 Authors@R: c(

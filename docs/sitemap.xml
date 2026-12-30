@@ -1,60 +1,22 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>/404.html</loc>
-  </url>
-  <url>
-    <loc>/articles/GWR.html</loc>
-  </url>
-  <url>
-    <loc>/articles/index.html</loc>
-  </url>
-  <url>
-    <loc>/authors.html</loc>
-  </url>
-  <url>
-    <loc>/index.html</loc>
-  </url>
-  <url>
-    <loc>/news/index.html</loc>
-  </url>
-  <url>
-    <loc>/reference/LMZ.F3GWR.test.html</loc>
-  </url>
-  <url>
-    <loc>/reference/georgia.html</loc>
-  </url>
-  <url>
-    <loc>/reference/ggwr.html</loc>
-  </url>
-  <url>
-    <loc>/reference/ggwr.sel.html</loc>
-  </url>
-  <url>
-    <loc>/reference/gw.adapt.html</loc>
-  </url>
-  <url>
-    <loc>/reference/gw.cov.html</loc>
-  </url>
-  <url>
-    <loc>/reference/gwr.bisquare.html</loc>
-  </url>
-  <url>
-    <loc>/reference/gwr.cv.html</loc>
-  </url>
-  <url>
-    <loc>/reference/gwr.gauss.html</loc>
-  </url>
-  <url>
-    <loc>/reference/gwr.html</loc>
-  </url>
-  <url>
-    <loc>/reference/gwr.morantest.html</loc>
-  </url>
-  <url>
-    <loc>/reference/gwr.tricube.html</loc>
-  </url>
-  <url>
-    <loc>/reference/index.html</loc>
-  </url>
+<urlset xmlns = 'http://www.sitemaps.org/schemas/sitemap/0.9'>
+<url><loc>https://rsbivand.github.io/spgwr/404.html</loc></url>
+<url><loc>https://rsbivand.github.io/spgwr/articles/GWR.html</loc></url>
+<url><loc>https://rsbivand.github.io/spgwr/articles/index.html</loc></url>
+<url><loc>https://rsbivand.github.io/spgwr/authors.html</loc></url>
+<url><loc>https://rsbivand.github.io/spgwr/index.html</loc></url>
+<url><loc>https://rsbivand.github.io/spgwr/news/index.html</loc></url>
+<url><loc>https://rsbivand.github.io/spgwr/reference/LMZ.F3GWR.test.html</loc></url>
+<url><loc>https://rsbivand.github.io/spgwr/reference/georgia.html</loc></url>
+<url><loc>https://rsbivand.github.io/spgwr/reference/ggwr.html</loc></url>
+<url><loc>https://rsbivand.github.io/spgwr/reference/ggwr.sel.html</loc></url>
+<url><loc>https://rsbivand.github.io/spgwr/reference/gw.adapt.html</loc></url>
+<url><loc>https://rsbivand.github.io/spgwr/reference/gw.cov.html</loc></url>
+<url><loc>https://rsbivand.github.io/spgwr/reference/gwr.bisquare.html</loc></url>
+<url><loc>https://rsbivand.github.io/spgwr/reference/gwr.cv.html</loc></url>
+<url><loc>https://rsbivand.github.io/spgwr/reference/gwr.gauss.html</loc></url>
+<url><loc>https://rsbivand.github.io/spgwr/reference/gwr.html</loc></url>
+<url><loc>https://rsbivand.github.io/spgwr/reference/gwr.morantest.html</loc></url>
+<url><loc>https://rsbivand.github.io/spgwr/reference/gwr.tricube.html</loc></url>
+<url><loc>https://rsbivand.github.io/spgwr/reference/index.html</loc></url>
 </urlset>
+

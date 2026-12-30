@@ -1,4 +1,8 @@
-# Version 0.6-37 (development)
+# Version 0.6-38 (development)
+
+* #8 update init.c to answer CRAN NOTE
+
+# Version 0.6-37 (2024-06-10)
 
 * #5 use GPKG not ESRI Shapefile from `spData`
 
